@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  
+  <!-- Viewport para diseño responsivo -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Página Responsiva</title>
+
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 5vw;
+    }
+
+    p {
+      font-size: 2vw;
+      padding: 10px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      width: 300px;
+      margin: 10px;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* Pantallas pequeñas (celular) */
+    @media (max-width: 600px) {
+      body {
+        background-color: lightblue;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+
+    /* Pantallas medianas (tablet) */
+    @media (min-width: 601px) and (max-width: 900px) {
+      body {
+        background-color: lightgreen;
+      }
+    }
+
+    /* Pantallas grandes (computador) */
+    @media (min-width: 901px) {
+      body {
+        background-color: lightcoral;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>actividad 11</h1>
+
+  <p>Este es un ejemplo de diseño responsivo que cambia según el tamaño de la pantalla.</p>
+
+  <div class="pregunta">En que consiste el Design responsive y que importancia tiene ?</div>
+    <div class="respuesta">El diseño responsivo (Responsive Design) consiste en crear páginas web que se adaptan automáticamente a diferentes tamaños de pantalla (celular, tablet, computador).</div>
+  <div class="pregunta">¿Qué es media queries?</div>
+  <div class="respuesta">Son reglas de CSS que permiten aplicar estilos dependiendo del tamaño de la pantalla o dispositivo.</div>
+  <div class="pregunta">¿Cómo se aplican las media queries?</div>
+  <div class="respuesta">Se usan dentro del archivo CSS con @media.</div>
+    <div class="card">
+      <img src="Captura de pantalla 2026-04-13 153239.png" alt="Imagen 1">
+      <p>https://www.politecnicomayor.edu.co/estudiantes/</p>
+    </div>
+
+    <div class="card">
+      <img src="Captura de pantalla 2026-04-13 153438.png" alt="Imagen 2">
+      <p>https://www.ieeltriunfosantateresa.edu.co/</p>
+    </div>
+  <div class="card">
+      <img src="Captura de pantalla 2026-04-13 153758.png" alt="Imagen 3">
+      <p>https://www.sena.edu.co/es-co/Paginas/default.aspx</p>
+    </div>
+    <div class="pregunta">¿Qué es el Viewport?</div>
+    <div class="respuesta">Es el área visible de una página web en el navegador del dispositivo.</div>
+  <div class="pregunta">Cómo se controla el viewport?</div>
+    <div class="respuesta">Se controla con una metaetiqueta en HTML.</div>
+    <div class="pregunta">Metaetiquetas comunes para viewport</div>
+    <div class="respuesta"><meta name="viewport" content="width=device-width, initial-scale=1.0"></div>
+    <div class="pregunta">Propiedades CSS relacionadas con viewport</div>
+    <div class="respuesta">div {
+  width: 50vw;
+}</div>
+    <div class="pregunta">Tipos de unidades relativas en CSS</div>
+    <div class="respuesta">%
+em
+rem
+vw
+vh
+
+👉 Se adaptan al tamaño de pantalla o elemento</div>
+
+</body>
+</html>
